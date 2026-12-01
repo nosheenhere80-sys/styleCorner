@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Style Corner | Fashion Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#" class="logo">Style<span>Corner.</span></a>
+
+        <nav id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#categories">Categories</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button id="cartButton" class="cart-button">
+                🛍 Cart (<span id="cartCount">0</span>)
+            </button>
+            <button class="menu-button" id="menuButton">☰</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="eyebrow">YOUR STYLE, YOUR CHOICE</p>
+            <h1>Discover Your<br>Perfect Style</h1>
+            <p>Explore the latest fashion trends and find outfits
+               that match your personality.</p>
+            <a href="#shop" class="primary-button">Shop Now</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1000" alt="Fashion collection">
+        </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="benefits">
+        <div>🚚 <span>Easy Shopping</span></div>
+        <div>✨ <span>Latest Trends</span></div>
+        <div>💗 <span>Favorite Styles</span></div>
+        <div>💰 <span>Affordable Prices</span></div>
+    </section>
+
+    <!-- Categories -->
+    <section class="section" id="categories">
+        <div class="section-heading">
+            <p class="eyebrow">EXPLORE YOUR STYLE</p>
+            <h2>Shop By Category</h2>
+        </div>
+
+        <div class="category-grid">
+            <button class="category-card" data-category="Dresses">
+                <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600" alt="Dresses">
+                <span>Dresses</span>
+            </button>
+            <button class="category-card" data-category="Western Wear">
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600" alt="Western wear">
+                <span>Western Wear</span>
+            </button>
+            <button class="category-card" data-category="Accessories">
+                <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=600" alt="Accessories">
+                <span>Accessories</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Shop -->
+    <section class="section shop-section" id="shop">
+        <div class="section-heading">
+            <p class="eyebrow">HANDPICKED FOR YOU</p>
+            <h2>Our Collection</h2>
+            <p>Find something beautiful for every occasion.</p>
+        </div>
+
+        <div class="shop-tools">
+            <input type="search" id="searchInput" placeholder="Search products...">
+
+            <div class="filters">
+                <button class="filter active" data-category="All">All</button>
+                <button class="filter" data-category="Dresses">Dresses</button>
+                <button class="filter" data-category="Western Wear">Western Wear</button>
+                <button class="filter" data-category="Accessories">Accessories</button>
+            </div>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+        <p id="noProducts" class="no-products" hidden>No products found.</p>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <div>
+            <p class="eyebrow">WELCOME TO STYLE CORNER</p>
+            <h2>Fashion That Feels Like You</h2>
+            <p>
+                Style Corner is your destination for beautiful,
+                trendy and affordable fashion. Discover your look
+                and express your personality with confidence.
+            </p>
+            <a href="#shop" class="primary-button">Explore Products</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=900" alt="Fashion store">
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>Style<span>Corner.</span></h2>
+        <p>Your fashion, your identity.</p>
+        <p>© 2026 Style Corner. All rights reserved.</p>
+    </footer>
+
+    <!-- Cart Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Shopping Cart -->
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h2>My Shopping Cart</h2>
+            <button id="closeCart" class="close-button">✕</button>
+        </div>
+
+        <div id="cartItems" class="cart-items"></div>
+
+        <div class="cart-footer">
+            <h3>Total: <span id="cartTotal">Rs. 0</span></h3>
+            <button id="checkoutButton" class="primary-button full-button">
+                Checkout
+            </button>
+            <p class="demo-note">Demo website. No real payment is processed.</p>
+        </div>
+    </aside>
+
+    <!-- Product Details Modal -->
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <button id="closeModal" class="close-button">✕</button>
+            <img id="modalImage" src="" alt="Product image">
+            <div>
+                <p class="eyebrow">STYLE CORNER COLLECTION</p>
+                <h2 id="modalName"></h2>
+                <p id="modalPrice" class="modal-price"></p>
+                <p id="modalCategory"></p>
+                <button id="modalAddButton" class="primary-button">
+                    Add to Cart
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Message -->
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
